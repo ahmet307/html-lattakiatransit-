@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html><!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Lattakia Transit | دليل النقل والمواصلات في اللاذقية</title>
+  <!-- Original App Logo Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23062b1c'/%3E%3Cstop offset='100%25' stop-color='%23116141'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold' x1='0.5' y1='0' x2='0.5' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fff1a8'/%3E%3Cstop offset='40%25' stop-color='%23f5cb6c'/%3E%3Cstop offset='100%25' stop-color='%23c4892c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23bg)'/%3E%3Cg fill='url(%23gold)'%3E%3Cpath fill-rule='evenodd' d='M188 128 C216 123 296 123 324 128 C346 132 356 146 356 174 L356 328 C356 348 344 358 322 358 L190 358 C168 358 156 348 156 328 L156 174 C156 146 166 132 188 128 Z M208 144 C200 144 196 148 196 154 C196 160 200 164 208 164 L304 164 C312 164 316 160 316 154 C316 148 312 144 304 144 Z M184 176 C174 176 168 182 168 194 L168 258 C168 272 178 280 198 282 L222 286 L290 286 L314 282 C334 280 344 272 344 258 L344 194 C344 182 338 176 328 176 Z M172 308 C170 322 182 332 198 332 C204 332 206 326 202 320 C194 310 182 304 172 308 Z M340 308 C330 304 318 310 310 320 C306 326 308 332 314 332 C330 332 342 322 340 308 Z M234 318 C227 318 224 322 224 328 C224 334 227 338 234 338 L278 338 C285 338 288 334 288 328 C288 322 285 318 278 318 Z'/%3E%3Cpath d='M160 176 L144 176 C137 176 134 180 134 188 L134 196 L130 196 C125 196 122 200 122 206 L122 226 C122 232 125 236 130 236 L136 236 C141 236 144 232 144 226 L144 206 C144 201 142 198 140 197 L140 190 C140 186 142 184 146 184 L160 184 Z'/%3E%3Cpath d='M352 176 L368 176 C375 176 378 180 378 188 L378 196 L382 196 C387 196 390 200 390 206 L390 226 C390 232 387 236 382 236 L376 236 C371 236 368 232 368 226 L368 206 C368 201 370 198 372 197 L372 190 C372 186 370 184 366 184 L352 184 Z'/%3E%3Cpath d='M174 354 L204 354 L204 374 C204 381 199 385 192 385 L186 385 C179 385 174 381 174 374 Z'/%3E%3Cpath d='M308 354 L338 354 L338 374 C338 381 333 385 326 385 L320 385 C313 385 308 381 308 374 Z'/%3E%3C/g%3E%3C/svg%3E" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cairo (Arabic) & Inter (English/Turkish) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d',
+              950: '#0a2618'
+            },
+            gold: {
+              400: '#facc15',
+              500: '#eab308',
+              600: '#ca8a04'
+            }
+          },
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            latin: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Cairo', 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html[dir="ltr"] body {
+      font-family: 'Inter', 'Cairo', sans-serif;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(21, 128, 61, 0.35);
+      border-radius: 9999px;
+    }
+    .tab-panel {
+      animation: fadeSlideIn 0.25s ease-out;
+    }
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .hub-node {
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      cursor: pointer;
+    }
+    .hub-node:hover {
+      transform: scale(1.08);
+    }
+    .hub-node.active-hub circle.pulse-ring {
+      animation: pulseRing 1.6s infinite;
+    }
+    @keyframes pulseRing {
+      0% { r: 14; opacity: 0.75; }
+      100% { r: 26; opacity: 0; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col selection:bg-brand-600 selection:text-white">
+
+  <!-- Top App Bar (Sticky Mobile-App Header) -->
+  <header class="sticky top-0 z-40 bg-gradient-to-l from-brand-950 via-brand-900 to-brand-800 text-white shadow-lg border-b border-brand-700/40">
+    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <!-- App Brand Logo -->
+      <div class="flex items-center gap-3 cursor-pointer" onclick="switchTab('routes')">
+        <div class="w-10 h-10 rounded-xl shadow-md border border-amber-300/35 overflow-hidden shrink-0">
+          <svg viewBox="0 0 512 512" class="w-full h-full block" role="img" aria-label="Lattakia Transit Logo">
+            <defs>
+              <linearGradient id="lt-bg-header" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0%" stop-color="#062b1c" />
+                <stop offset="55%" stop-color="#0b462e" />
+                <stop offset="100%" stop-color="#126644" />
+              </linearGradient>
+              <linearGradient id="lt-gold-header" x1="0.5" y1="0" x2="0.5" y2="1">
+                <stop offset="0%" stop-color="#fff2ad" />
+                <stop offset="38%" stop-color="#f5ca69" />
+                <stop offset="78%" stop-color="#dfa243" />
+                <stop offset="100%" stop-color="#be8126" />
+              </linearGradient>
+            </defs>
+            <rect width="512" height="512" fill="url(#lt-bg-header)" />
+            <g fill="url(#lt-gold-header)">
+              <!-- Main Bus Body with Cutouts -->
+              <path fill-rule="evenodd" d="M188 128 C216 123 296 123 324 128 C346 132 356 146 356 174 L356 328 C356 348 344 358 322 358 L190 358 C168 358 156 348 156 328 L156 174 C156 146 166 132 188 128 Z M208 144 C200 144 196 148 196 154 C196 160 200 164 208 164 L304 164 C312 164 316 160 316 154 C316 148 312 144 304 144 Z M184 176 C174 176 168 182 168 194 L168 258 C168 272 178 280 198 282 L222 286 L290 286 L314 282 C334 280 344 272 344 258 L344 194 C344 182 338 176 328 176 Z M172 308 C170 322 182 332 198 332 C204 332 206 326 202 320 C194 310 182 304 172 308 Z M340 308 C330 304 318 310 310 320 C306 326 308 332 314 332 C330 332 342 322 340 308 Z M234 318 C227 318 224 322 224 328 C224 334 227 338 234 338 L278 338 C285 338 288 334 288 328 C288 322 285 318 278 318 Z" />
+              <!-- Left Side Mirror -->
+              <path d="M160 176 L144 176 C137 176 134 180 134 188 L134 196 L130 196 C125 196 122 200 122 206 L122 226 C122 232 125 236 130 236 L136 236 C141 236 144 232 144 226 L144 206 C144 201 142 198 140 197 L140 190 C140 186 142 184 146 184 L160 184 Z" />
+              <!-- Right Side Mirror -->
+              <path d="M352 176 L368 176 C375 176 378 180 378 188 L378 196 L382 196 C387 196 390 200 390 206 L390 226 C390 232 387 236 382 236 L376 236 C371 236 368 232 368 226 L368 206 C368 201 370 198 372 197 L372 190 C372 186 370 184 366 184 L352 184 Z" />
+              <!-- Left & Right Wheels -->
+              <path d="M174 354 L204 354 L204 374 C204 381 199 385 192 385 L186 385 C179 385 174 381 174 374 Z" />
+              <path d="M308 354 L338 354 L338 374 C338 381 333 385 326 385 L320 385 C313 385 308 381 308 374 Z" />
+            </g>
+          </svg>
+        </div>
+        <div>
+          <h1 class="font-extrabold text-base sm:text-lg leading-tight tracking-tight flex items-center gap-1.5">
+            <span>Lattakia Transit</span>
+            <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          </h1>
+          <p data-i18n="appSubtitle" class="text-[11px] sm:text-xs text-emerald-200/90 leading-none mt-0.5">دليل النقل الداخلي في اللاذقية</p>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation Pills -->
+      <nav class="hidden md:flex items-center gap-1 bg-brand-950/50 p-1 rounded-2xl border border-white/10">
+        <button onclick="switchTab('routes')" data-nav="routes" class="nav-btn-desktop px-4 py-1.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 bg-brand-600 text-white shadow">
+          <i class="fa-solid fa-route text-xs"></i>
+          <span data-i18n="navRoutes">الخطوط</span>
+        </button>
+        <button onclick="switchTab('map')" data-nav="map" class="nav-btn-desktop px-4 py-1.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 text-emerald-100 hover:bg-white/10">
+          <i class="fa-solid fa-map-location-dot text-xs"></i>
+          <span data-i18n="navMap">الخريطة</span>
+        </button>
+        <button onclick="switchTab('download')" data-nav="download" class="nav-btn-desktop px-4 py-1.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 text-emerald-100 hover:bg-white/10">
+          <i class="fa-brands fa-android text-xs text-gold-400"></i>
+          <span data-i18n="navDownload">تحميل التطبيق</span>
+        </button>
+        <button onclick="switchTab('privacy')" data-nav="privacy" class="nav-btn-desktop px-4 py-1.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 text-emerald-100 hover:bg-white/10">
+          <i class="fa-solid fa-shield-halved text-xs"></i>
+          <span data-i18n="navPrivacy">الخصوصية</span>
+        </button>
+      </nav>
+
+      <!-- Language & Theme Controls -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <!-- Language Switcher -->
+        <div class="flex items-center bg-brand-950/60 border border-white/15 rounded-xl p-0.5 text-xs font-bold">
+          <button onclick="setLanguage('ar')" id="lang-ar" class="px-2 py-1 rounded-lg bg-gold-500 text-brand-950 transition">عربي</button>
+          <button onclick="setLanguage('en')" id="lang-en" class="px-2 py-1 rounded-lg text-emerald-100 hover:text-white transition">EN</button>
+          <button onclick="setLanguage('tr')" id="lang-tr" class="px-2 py-1 rounded-lg text-emerald-100 hover:text-white transition">TR</button>
+        </div>
+
+        <!-- Dark Mode Toggle -->
+        <button onclick="toggleDarkMode()" aria-label="Toggle Theme" class="w-9 h-9 rounded-xl bg-brand-950/60 border border-white/15 flex items-center justify-center text-emerald-100 hover:text-gold-400 transition">
+          <i id="theme-icon" class="fa-solid fa-moon text-sm"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main App Container -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 pt-4 pb-24 md:pb-12">
+
+    <!-- Compact Download Banner (Visible on Routes & Map views) -->
+    <div id="top-promo-banner" class="mb-5 rounded-2xl bg-gradient-to-r from-brand-900 via-brand-800 to-emerald-800 text-white p-3.5 sm:p-4 shadow-md border border-brand-700/50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl bg-white/10 backdrop-blur flex items-center justify-center shrink-0 border border-white/15">
+          <i class="fa-brands fa-android text-2xl text-gold-400"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span data-i18n="bannerBadge" class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-gold-500 text-brand-950">تطبيق أندرويد مجاني</span>
+            <span class="text-xs text-emerald-200">v1.0 APK</span>
+          </div>
+          <p data-i18n="bannerTitle" class="font-bold text-sm sm:text-base mt-0.5">حمّل تطبيق Lattakia Transit على هاتفك الآن</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 w-full sm:w-auto">
+        <button onclick="switchTab('download')" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 active:scale-[0.98] text-brand-950 font-extrabold text-xs sm:text-sm shadow transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-download"></i>
+          <span data-i18n="bannerBtn">تحميل من Uptodown</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ==================== TAB 1: ROUTES EXPLORER ==================== -->
+    <section id="tab-routes" class="tab-panel space-y-4">
+      <!-- Search & Quick Filter Card -->
+      <div class="bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-5 shadow-sm border border-slate-200/80 dark:border-slate-800">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <div>
+            <h2 data-i18n="routesHeading" class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">خطوط السرافيس والباصات</h2>
+            <p data-i18n="routesSubheading" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">ابحث باسم الحي، الجامعة، الكورنيش أو رقم الخط</p>
+          </div>
+          <span id="routes-count-badge" class="self-start sm:self-center text-xs font-bold px-3 py-1 rounded-full bg-brand-50 text-brand-800 dark:bg-brand-950 dark:text-emerald-300 border border-brand-200 dark:border-brand-800">
+            8 خطوط نشطة
+          </span>
+        </div>
+
+        <!-- Search Input -->
+        <div class="relative">
+          <i class="fa-solid fa-magnifying-glass absolute top-1/2 -translate-y-1/2 start-4 text-slate-400"></i>
+          <input
+            type="text"
+            id="route-search-input"
+            oninput="filterRoutes()"
+            data-i18n-placeholder="searchPlaceholder"
+            placeholder="ابحث عن محطة أو خط (مثال: الجامعة، الزراعة، الكورنيش)..."
+            class="w-full ps-11 pe-10 py-3 rounded-2xl bg-slate-100 dark:bg-slate-800/90 border border-transparent focus:border-brand-600 focus:bg-white dark:focus:bg-slate-800 text-sm outline-none transition"
+          />
+          <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute top-1/2 -translate-y-1/2 end-3 w-7 h-7 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center text-xs">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- Quick Category Chips -->
+        <div class="flex items-center gap-2 overflow-x-auto pt-3 pb-1 no-scrollbar">
+          <button onclick="setCategoryFilter('all')" data-cat="all" class="cat-chip shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-brand-700 text-white transition" data-i18n="catAll">الكل</button>
+          <button onclick="setCategoryFilter('university')" data-cat="university" class="cat-chip shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-brand-50 dark:hover:bg-slate-700 transition" data-i18n="catUni">الجامعة والزراعة</button>
+          <button onclick="setCategoryFilter('center')" data-cat="center" class="cat-chip shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-brand-50 dark:hover:bg-slate-700 transition" data-i18n="catCenter">المركز والكورنيش</button>
+          <button onclick="setCategoryFilter('north')" data-cat="north" class="cat-chip shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-brand-50 dark:hover:bg-slate-700 transition" data-i18n="catNorth">المشروع ودمسرخو</button>
+          <button onclick="setCategoryFilter('south')" data-cat="south" class="cat-chip shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-brand-50 dark:hover:bg-slate-700 transition" data-i18n="catSouth">الرمل والأزهري</button>
+        </div>
+      </div>
+
+      <!-- Routes Grid -->
+      <div id="routes-list" class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="routes-empty" class="hidden bg-white dark:bg-slate-900 rounded-3xl p-8 text-center border border-slate-200 dark:border-slate-800">
+        <div class="w-14 h-14 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-400 flex items-center justify-center mx-auto mb-3 text-2xl">
+          <i class="fa-solid fa-route"></i>
+        </div>
+        <h3 data-i18n="noResultsTitle" class="font-bold text-base">لم يتم العثور على خطوط مطابقة</h3>
+        <p data-i18n="noResultsDesc" class="text-xs text-slate-500 mt-1">جرّب البحث بكلمة أخرى أو اختر "الكل" لعرض جميع المسارات.</p>
+        <button onclick="clearSearch()" data-i18n="resetBtn" class="mt-4 px-4 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold">إعادة الضبط</button>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: INTERACTIVE MAP & HUBS ==================== -->
+    <section id="tab-map" class="tab-panel hidden space-y-4">
+      <div class="bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-6 shadow-sm border border-slate-200/80 dark:border-slate-800">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 data-i18n="mapHeading" class="text-lg sm:text-xl font-extrabold">خريطة المحطات الرئيسية</h2>
+            <p data-i18n="mapSubheading" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">اضغط على أي عقدة مواصلات لمعرفة الخطوط التي تمر منها</p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-700 dark:text-emerald-400 bg-brand-50 dark:bg-brand-950 px-3 py-1.5 rounded-xl border border-brand-200 dark:border-brand-800">
+            <i class="fa-solid fa-hand-pointer"></i>
+            <span data-i18n="mapHint">تفاعلي - اختر محطة</span>
+          </span>
+        </div>
+
+        <!-- Stylized Schematic SVG Map of Lattakia Hubs -->
+        <div class="relative rounded-2xl bg-gradient-to-b from-sky-50 to-emerald-50/60 dark:from-slate-950 dark:to-brand-950/40 border border-slate-200 dark:border-slate-800 overflow-hidden p-2">
+          <svg viewBox="0 0 600 360" class="w-full h-auto max-h-[380px] select-none" role="img" aria-label="Lattakia Transit Schematic Map">
+            <!-- Mediterranean Sea Coastline Decoration -->
+            <path d="M 0,0 L 145,0 Q 120,90 135,175 Q 150,260 110,360 L 0,360 Z" fill="#0ea5e9" fill-opacity="0.14" />
+            <path d="M 145,0 Q 120,90 135,175 Q 150,260 110,360" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="6 4" stroke-opacity="0.45" />
+            <text x="55" y="185" fill="#0284c7" fill-opacity="0.65" font-size="13" font-weight="700" text-anchor="middle" transform="rotate(-82 55 185)">البحر المتوسط</text>
+
+            <!-- Transit Lines Connecting Hubs -->
+            <!-- North-South Coastal & Central Corridor -->
+            <path d="M 235,52 L 265,120 L 295,185 L 220,235 L 245,308" fill="none" stroke="#16a34a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75" />
+            <!-- University - Ziraa - Sheikh Daher Corridor -->
+            <path d="M 295,185 L 395,165 L 485,135" fill="none" stroke="#eab308" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85" />
+            <!-- Azhari & Hospital Corridor -->
+            <path d="M 395,165 L 465,245 L 245,308" fill="none" stroke="#0d9488" stroke-width="4" stroke-dash
